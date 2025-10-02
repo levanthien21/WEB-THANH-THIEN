@@ -1,0 +1,12 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#049BD2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0389b8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="url(#logoGradient)"/>
+  <circle cx="64" cy="45" r="15" fill="white" opacity="0.9"/>
+  <text x="64" y="85" text-anchor="middle" fill="white" font-size="14" font-family="Arial, sans-serif" font-weight="bold">THANH</text>
+  <text x="64" y="105" text-anchor="middle" fill="white" font-size="14" font-family="Arial, sans-serif" font-weight="bold">THIỆN</text>
+</svg>
